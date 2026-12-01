@@ -1,0 +1,35 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    background-color: rgb(129, 177, 196);
+}
+
+h2 {
+    color: rgb(47, 90, 116);
+}
+
+h1 {
+    color: rgb(5, 69, 78);
+}
+
+h3 {
+    color: rgb(55, 124, 131);
+}
+h4{
+    color: rgb(1, 39, 61);
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+
+}
+
+
+
+
